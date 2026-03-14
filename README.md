@@ -1,1 +1,1 @@
-# peduha2.0_mysql
+# peduha2.0

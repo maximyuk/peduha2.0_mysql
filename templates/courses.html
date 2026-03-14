@@ -1,0 +1,60 @@
+{% extends "layout.html" %}
+
+{% block title %}Запис на курси — ВПФК{% endblock %}
+
+{% block content %}
+  <section class="hero hero-inner">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">Підготовчі курси</div>
+      <h1>Запис на курси для абітурієнтів</h1>
+      <p>
+        Оберіть напрям, залиште контактні дані та отримайте підтвердження від приймальної комісії.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+      <div>
+        <h2>Що входить у підготовку</h2>
+        <div class="doc-list">
+          <div class="doc-item">Українська мова</div>
+          <div class="doc-item">Математика</div>
+          <div class="doc-item">Біологія</div>
+          <div class="doc-item">Образотворче мистецство</div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <h3>Форма заявки</h3>
+        <p><strong>Телефон:</strong> +38(033)4235555</p>
+        <p><strong>Графік:</strong> Пн–Пт 08:00–17:00</p>
+        <a class="btn primary" href="{{ url_for('courses_apply') }}">Надіслати заявку</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Розклад заняття</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="date-pill">Коли?</div>
+          <div>
+            <h3>Підготовчі курси</h3>
+            <p>Щосуботи, в червні щосуботи та середи</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="date-pill">4 місяці</div>
+          <div>
+            <h3>Тривалість курсу</h3>
+            <p>1-2 заняття на тиждень, індивідуальні рекомендації перед вступом.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

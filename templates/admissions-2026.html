@@ -1,0 +1,187 @@
+{% extends "layout.html" %}
+
+{% block title %}Абітурієнт-2026 — ВПФК{% endblock %}
+
+{% block content %}
+  <section class="hero hero-inner">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">Абітурієнт-2026</div>
+      <h1>Вступ до коледжу у 3 кроки</h1>
+      <p>Підготовка документів, подача та зарахування — все в одному місці.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#steps">Як вступити</a>
+        <a class="btn outline" href="#dates">Ключові дати</a>
+      </div>
+    </div>
+  </section>
+
+        <section class="section" id="steps">
+        <div class="container">
+          <div class="section-kicker">Вступ</div>
+          <h2>Як вступити за 3 кроки</h2>
+          <p>Без зайвої бюрократії: тільки ключові кроки, які вам потрібні.</p>
+          <div class="steps-grid">
+            <article class="step-card modern">
+              <div class="step-head">
+                <span class="step-index">01</span>
+              </div>
+              <h3>Обрати програму</h3>
+              <p>Ознайомтесь зі спеціальностями й умовами вступу.</p>
+              <a class="link" href="{{ admissions.step1_url }}">{{ admissions.step1_text }}</a>
+            </article>
+            <article class="step-card modern">
+              <div class="step-head">
+                <span class="step-index">02</span>
+              </div>
+              <h3>Підготувати документи</h3>
+              <p>Список документів і шаблони заяв доступні нижче.</p>
+              <a class="link" href="{{ admissions.step2_url }}">{{ admissions.step2_text }}</a>
+            </article>
+            <article class="step-card modern">
+              <div class="step-head">
+                <span class="step-index">03</span>
+              </div>
+              <h3>Подати заявку</h3>
+              <p>Онлайн через кабінет або особисто у приймальній комісії.</p>
+              <a class="link" href="{{ admissions.step3_url }}">{{ admissions.step3_text }}</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+  <section class="section section-alt" id="dates">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ключові дати вступу на базі 9 класів</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="date-pill">з 25.06 по 01.07</div>
+          <div>
+            <h3>Реєстрація електронних кабінетів</h3>
+            <p>Онлайн-кабінет абітурієнта відкрито для реєстрації.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="date-pill">01.07 по 14.07</div>
+          <div>
+            <h3>Прийом заяв та документів</h3>
+            <p>Реєстрація документів приймальною комісією коледжу</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="date-pill">25 липня</div>
+          <div>
+            <h3>Творчі конкурси та співбесіди</h3>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="date-pill">до 01.08</div>
+          <div>
+            <h3>Зарахування на державну форму</h3>
+            <p>Реєстрація документів приймальною комісією коледжу</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="date-pill">до 04.08</div>
+          <div>
+            <h3>Зарахування на платну форму</h3>
+            <p>Реєстрація документів приймальною комісією коледжу</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+        <section class="section" id="documents">
+        <div class="container">
+          <div class="section-kicker">Документи</div>
+          <h2>Пакет документів</h2>
+          <p>Підготуйте папери завчасно, щоб подача пройшла без стресу.</p>
+          <div class="doc-grid">
+            <article class="doc-card">
+              <span class="doc-badge">E</span>
+              <h3>Електронна пошта</h3>
+              <p>Актуальна електронна пошта вступника</p>
+            </article>
+            <article class="doc-card">
+              <span class="doc-badge">0</span>
+              <h3>Документ про освіту</h3>
+              <p>Атестат / свідоцтво про освіту.</p>
+            </article>
+            <article class="doc-card">
+              <span class="doc-badge">ID</span>
+              <h3>Паспорт / ID-картка</h3>
+              <p>Оригінал і скан-копія.</p>
+            </article>
+            <article class="doc-card">
+              <span class="doc-badge">3×4</span>
+              <h3>Фотокартки 3×4</h3>
+              <p>Кольорові, актуальні.</p>
+            </article>
+            <article class="doc-card">
+              <span class="doc-badge">+</span>
+              <h3>Інші документи</h3>
+              <p>Додаткові документи за потреби.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+        <section class="section section-alt">
+        <div class="container">
+          <div class="course-banner">
+            <div class="course-content">
+              <div class="course-kicker">Підготовчі курси</div>
+              <h2>Інтенсив для абітурієнтів</h2>
+              <p>Прокачайте ключові дисципліни, підготуйтеся до вступу та отримайте твердість у своїх знаннях.</p>
+              <div class="course-meta">
+                <div>Тривалість: з 21.02 по 27.06.2026</div>
+                
+              </div>
+            </div>
+            <div class="course-actions">
+                            <a class="btn primary" href="#">Записатися на курси</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>FAQ для абітурієнтів</h2>
+        <span class="muted">Відповіді на найчастіші запитання</span>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Чи є бюджетні місця?</summary>
+          <p>Так, кількість бюджетних місць визначається щороку за спеціальностями.</p>
+        </details>
+        <details>
+          <summary>Які формати навчання доступні?</summary>
+          <p>Денна форма, а також змішаний формат для окремих програм.</p>
+        </details>
+        <details>
+          <summary>Як подати документи онлайн?</summary>
+          <p>Через електронний кабінет абітурієнта — посилання буде у розділі «Абітурієнту».</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contacts">
+    <div class="container split">
+      <div>
+        <h2>Контакти приймальної комісії</h2>
+        <p>Ми відповідаємо швидко — телефонуйте або пишіть.</p>
+      </div>
+      <div class="contact-card">
+        <p><strong>Телефон:</strong> +38(063)7952184</p>
+        <p><strong>Графік:</strong> Пн–Пт 08:00–17:00</p>
+        <a class="btn outline" href="#">Написати запитання</a>
+      </div>
+    </div>
+  </section>
+{% endblock %}
